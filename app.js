@@ -49,6 +49,6 @@ http.createServer((req, res) => {
       </body>
     </html>
   `);
-}).listen(3000, () => {
+}).listen(3000, '0.0.0.0', () => {
   console.log('Server running at http://localhost:3000');
 });
